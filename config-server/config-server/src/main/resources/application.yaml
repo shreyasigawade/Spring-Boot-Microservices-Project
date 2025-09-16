@@ -1,0 +1,9 @@
+# Application configuration file# This file contains settings for the application, including server port and database connection.
+server:
+    port: 8088
+
+spring:
+  profiles:
+    active: native
+
+
